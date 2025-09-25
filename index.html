@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jordi Mendoza - Fotógrafo de Naturaleza en Ciudad de México | Biodiversidad y Especies Protegidas</title>
+    <meta name="description" content="Jordi Mendoza, fotógrafo de naturaleza en Ciudad de México. Especializado en biodiversidad, lobo mexicano (canis lupus baileyi), áreas naturales protegidas y retrato animal. Servicios profesionales de fotografía natural.">
+    <meta name="keywords" content="Jordi Mendoza, fotografía naturaleza, biodiversidad, lobo mexicano, canis lupus baileyi, áreas naturales protegidas, retrato animal, capital natural, reserva de la biósfera, parque nacional, especies protegidas, área de protección de flora y fauna, Ciudad de México">
+    <meta name="author" content="Jordi Mendoza">
+    <meta name="geo.region" content="MX-CMX">
+    <meta name="geo.placename" content="Ciudad de México">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jordi Mendoza - Fotógrafo de Naturaleza en CDMX">
+    <meta property="og:description" content="Fotógrafo especializado en biodiversidad, lobo mexicano y áreas naturales protegidas de México. Servicios profesionales desde Ciudad de México.">
+    <meta property="og:image" content="https://jordimendoza.com/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jordi Mendoza - Fotógrafo de Naturaleza CDMX">
+    <meta name="twitter:description" content="Especialista en biodiversidad mexicana, lobo mexicano y áreas naturales protegidas">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&family=Josefin+Slab:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: #EEE3A3;
+            color: #000;
+            font-family: 'Josefin Sans', sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-image: linear-gradient(to bottom, #EEE3A3, #E8D98A);
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .logo {
+            font-family: 'Josefin Slab', serif;
+            font-size: 2.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #000;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .logo:hover {
+            color: #F16539;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: #000;
+            font-style: italic;
+            font-weight: 600;
+        }
+        
+        .location {
+            font-size: 1rem;
+            margin-bottom: 30px;
+            color: #F16539;
+            font-weight: 600;
+        }
+        
+        .image-container {
+            margin: 30px 0;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .main-image {
+            max-width: 100%;
+            height: auto;
+            width: 1418px;
+            max-width: 90vw;
+            border-radius: 8px;
+        }
+        
+        .main-text {
+            font-size: 1.5rem;
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #FFFFFF;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            border-left: 5px solid #F16539;
+            font-style: italic;
+            text-align: left;
+        }
+        
+        .quote-mark {
+            font-size: 3rem;
+            color: #F16539;
+            line-height: 1;
+            margin-right: 10px;
+            float: left;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .social-link {
+            color: #F16539;
+            font-size: 2.5rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            color: #F33;
+            transform: scale(1.1);
+        }
+        
+        .art-portfolio {
+            margin-top: 25px;
+        }
+        
+        .art-link {
+            display: inline-block;
+            background-color: #F16539;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+        
+        .art-link:hover {
+            background-color: #F33;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .signature {
+            font-family: 'Josefin Slab', serif;
+            font-size: 1.8rem;
+            margin-top: 20px;
+            font-weight: 600;
+            color: #000;
+        }
+        
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #666;
+            text-align: center;
+            width: 100%;
+        }
+        
+        .copyright {
+            margin-top: 10px;
+        }
+        
+        /* Animación sutil */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .main-text {
+            animation: fadeIn 1.5s ease-out;
+        }
+        
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2.2rem;
+            }
+            
+            .main-text {
+                font-size: 1.2rem;
+                padding: 15px;
+            }
+            
+            .social-link {
+                font-size: 2rem;
+            }
+            
+            .social-links {
+                gap: 20px;
+            }
+            
+            .signature {
+                font-size: 1.5rem;
+            }
+            
+            .quote-mark {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .logo {
+                font-size: 1.8rem;
+            }
+            
+            .main-text {
+                font-size: 1rem;
+                text-align: center;
+            }
+            
+            .social-link {
+                font-size: 1.8rem;
+            }
+            
+            .social-links {
+                gap: 15px;
+            }
+            
+            .signature {
+                font-size: 1.3rem;
+            }
+            
+            .art-link {
+                padding: 10px 20px;
+                font-size: 1rem;
+            }
+            
+            .quote-mark {
+                float: none;
+                display: block;
+                margin: 0 auto 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <div class="image-container">
+            <img src="Jordi-Mendoza-logo.png" alt="Jordi Mendoza - Fotografía de Naturaleza y Aventura" class="main-image">
+        </div>
+        
+        <div class="main-text">
+            <span class="quote-mark">"</span>
+            Siempre estoy donde menos lo esperas, obteniendo la imagen que no sabías que necesitabas. Ya sea tomando video debajo del agua o una foto fija en lo alto de una montaña, tengo las habilidades extremas para hacer que ocurra. Siempre estoy listo para una aventura ¡Trabajemos juntos!
+        </div>
+        
+        <div class="signature">- Jordi Mendoza -</div>
+        
+        <div class="art-portfolio">
+            <a href="https://jordimendoza.art" class="art-link" aria-label="Contrata mis servicios de fotografía en jordimendoza.art">
+                <i class="fas fa-camera"></i> Contrata Mis Servicios de Fotografía - jordimendoza.art
+            </a>
+        </div>
+        
+        <div class="social-links">
+            <a href="https://www.instagram.com/jordimendozah/" class="social-link" aria-label="Sígueme en Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/jordimendozah" class="social-link" aria-label="Sígueme en Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.youtube.com/channel/UCc9Z0VuFlFo7i_7ge012AMg" class="social-link" aria-label="Suscríbete a mi canal de YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="copyright">&copy; 2023 Jordi Mendoza. Todos los derechos reservados.</div>
+        <div>Fotógrafo de Naturaleza en Ciudad de México | Especialista en Aventura y Fotografía Extrema</div>
+    </footer>
+
+    <script>
+        // Efecto de escritura para el tagline
+        document.addEventListener('DOMContentLoaded', function() {
+            const tagline = document.querySelector('.tagline');
+            const originalText = tagline.textContent;
+            tagline.textContent = '';
+            
+            let i = 0;
+            const typeWriter = () => {
+                if (i < originalText.length) {
+                    tagline.textContent += originalText.charAt(i);
+                    i++;
+                    setTimeout(typeWriter, 100);
+                }
+            };
+            
+            setTimeout(typeWriter, 1000);
+        });
+    </script>
+</body>
+</html>
